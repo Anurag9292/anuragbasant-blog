@@ -24,6 +24,8 @@ export function genPageMetadata({ title, description, image, ...rest }: PageSEOP
     },
     twitter: {
       title: `${title} | ${siteMetadata.title}`,
+      site: siteMetadata.twitterHandle,
+      creator: siteMetadata.twitterHandle,
       card: 'summary_large_image',
       images: image ? [image] : [siteMetadata.socialBanner],
     },
