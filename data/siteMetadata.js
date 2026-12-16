@@ -34,10 +34,11 @@ const siteMetadata = {
   comments: {
     provider: 'giscus',
     giscusConfig: {
-      repo: process.env.NEXT_PUBLIC_GISCUS_REPO,
-      repositoryId: process.env.NEXT_PUBLIC_GISCUS_REPOSITORY_ID,
-      category: process.env.NEXT_PUBLIC_GISCUS_CATEGORY,
-      categoryId: process.env.NEXT_PUBLIC_GISCUS_CATEGORY_ID,
+      // Public Giscus ids (from giscus.app); env vars override them if set
+      repo: process.env.NEXT_PUBLIC_GISCUS_REPO || 'Anurag9292/anuragbasant-blog',
+      repositoryId: process.env.NEXT_PUBLIC_GISCUS_REPOSITORY_ID || 'R_kgDOOVvrFw',
+      category: process.env.NEXT_PUBLIC_GISCUS_CATEGORY || 'Announcements',
+      categoryId: process.env.NEXT_PUBLIC_GISCUS_CATEGORY_ID || 'DIC_kwDOOVvrF84DNmF-',
       mapping: 'pathname',
       reactions: '1',
       metadata: '0',
