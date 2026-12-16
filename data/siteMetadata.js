@@ -7,8 +7,8 @@ const siteMetadata = {
   language: 'en-us',
   theme: 'system', // system, dark or light
   siteUrl: 'https://anuragbasant.com',
-  siteRepo: 'https://github.com/Anurag9292',
-  siteLogo: `${process.env.BASE_PATH || ''}/static/images/logo.png`,
+  siteRepo: 'https://github.com/Anurag9292/anuragbasant-blog',
+  siteLogo: `${process.env.BASE_PATH || ''}/static/images/twitter-card.png`,
   socialBanner: `${process.env.BASE_PATH || ''}/static/images/twitter-card.png`,
   mastodon: '',
   email: 'anuragbasant@gmail.com',
