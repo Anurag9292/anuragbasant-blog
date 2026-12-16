@@ -67,6 +67,8 @@ export async function generateMetadata(props: {
     twitter: {
       card: 'summary_large_image',
       title: post.title,
+      site: siteMetadata.twitterHandle,
+      creator: siteMetadata.twitterHandle,
       description: post.summary,
       images: imageList,
     },

@@ -53,6 +53,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     title: siteMetadata.title,
+    site: siteMetadata.twitterHandle,
+    creator: siteMetadata.twitterHandle,
     card: 'summary_large_image',
     images: [siteMetadata.socialBanner],
   },
